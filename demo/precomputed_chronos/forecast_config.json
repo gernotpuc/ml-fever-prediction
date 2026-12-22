@@ -1,0 +1,14 @@
+{
+  "model": "amazon/chronos-2",
+  "chronos_forecasting_version": "2.0.0",
+  "torch_version": "2.7.1+cpu",
+  "device": "cpu",
+  "dataloader_workers": 0,
+  "forecast_cutoff_hours": 48,
+  "forecast_horizon_hours": [
+    56,
+    64,
+    72
+  ],
+  "forecast_feature": "max of three point/median forecasts"
+}

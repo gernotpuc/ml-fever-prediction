@@ -1,0 +1,4 @@
+cohort,encounters,forecast_steps,mae_celsius
+development,240,720,0.45225622876485183
+temporal_holdout,100,300,0.4777441584269205
+external,160,480,0.504739909807841
