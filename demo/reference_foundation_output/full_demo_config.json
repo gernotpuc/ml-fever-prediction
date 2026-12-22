@@ -1,0 +1,19 @@
+{
+  "data_dir": "demo/data",
+  "output_dir": "demo/reference_foundation_output",
+  "chronos_model": "amazon/chronos-2",
+  "chronos_device": "cpu",
+  "tabpfn_device": "cpu",
+  "tabpfn_model_path": "auto",
+  "tabpfn_estimators": 1,
+  "threads": 4,
+  "batch_size": 32,
+  "outer_splits": 2,
+  "inner_splits": 2,
+  "repeats": 1,
+  "bootstraps": 30,
+  "seed": 42,
+  "reuse_forecasts": null,
+  "include_lr": true,
+  "forecast_directory": "demo/precomputed_chronos"
+}
