@@ -16,6 +16,7 @@ from sklearn.preprocessing import MinMaxScaler
 import numpy as np
 import pandas as pd
 
+
 LOGGER = logging.getLogger(__name__)
 
 
@@ -335,14 +336,6 @@ def _merge_asof_by_encounter(
     return merged.sort_values([by_col, time_col])
 
 
-
-
-from __future__ import annotations
-
-from typing import List, Sequence, Tuple
-import logging
-import numpy as np
-import pandas as pd
 
 LOGGER = logging.getLogger(__name__)
 
