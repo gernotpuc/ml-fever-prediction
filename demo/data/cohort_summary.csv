@@ -1,0 +1,4 @@
+cohort,encounters,patients,fever_positive,fever_prevalence
+development,240,192,114,0.475
+temporal_holdout,100,80,37,0.37
+external,160,128,52,0.325
