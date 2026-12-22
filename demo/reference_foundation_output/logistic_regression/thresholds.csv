@@ -1,0 +1,13 @@
+cohort,repeat,fold,rule,threshold,params
+development_cv,0,1,Default-0.5,0.5,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+development_cv,0,1,MCC-optimal,0.6365375711844528,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+development_cv,0,1,Youden,0.40033796922722875,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+development_cv,0,2,Default-0.5,0.5,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+development_cv,0,2,MCC-optimal,0.37943835843982204,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+development_cv,0,2,Youden,0.4860771118162792,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+temporal_holdout,0,0,Default-0.5,0.5,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+temporal_holdout,0,0,MCC-optimal,0.4597593178405038,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+temporal_holdout,0,0,Youden,0.4597593178405038,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+external,0,0,Default-0.5,0.5,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+external,0,0,MCC-optimal,0.4597593178405038,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
+external,0,0,Youden,0.4597593178405038,"{""penalty"": ""l2"", ""C"": 0.09846738873614563}"
